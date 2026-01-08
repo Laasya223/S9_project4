@@ -1,0 +1,8 @@
+*{
+    background-color: purple;
+}
+
+.head{
+    display: flex;
+    gap: 20px;
+}
